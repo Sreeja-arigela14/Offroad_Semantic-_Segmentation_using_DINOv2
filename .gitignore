@@ -1,0 +1,7 @@
+*.pth
+Offroad_Segmentation_Training_Dataset/
+*.zip
+outputs/
+__pycache__/
+.cache/
+.env
